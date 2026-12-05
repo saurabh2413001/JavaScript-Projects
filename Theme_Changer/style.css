@@ -1,0 +1,29 @@
+    button{
+      min-width: 150px;
+      min-height: 150px;
+      padding: auto;
+      margin: 10px;
+    }
+    #white{
+      background-color: white;
+      text-align: center;
+    }
+    #red{
+      background-color: red;
+    }
+    #yellow{
+        background-color: yellow;
+    }
+    #blue{
+        background-color: blue;
+    }
+    #green{
+        background-color: green;
+    }
+    #black{
+        background-color: black;
+        color: white;
+    }
+    #brown{
+        background-color: brown;
+    }
