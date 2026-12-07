@@ -1,2 +1,12 @@
 # JavaScript-Projects
-This is a repo in which I collect my JS project.
+
+This is a repo in which I collect my JS projects.
+
+## BMI Calculator
+🔗 https://javascript-projects-bmicalculator.vercel.app/
+
+## Theme Changer
+🔗 https://javascript-projects-themechanger.vercel.app/
+
+## ColorFull Screen
+🔗 https://javascript-projects-colorfullscreen.vercel.app/
