@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Clock App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="themeBtn">Change Theme</button>
+
+    <h1>My Clock</h1>
+
+    <nav>
+        <button class="tab-btn" data-tab="digital">Digital</button>
+        <button class="tab-btn" data-tab="analog">Analog</button>
+        <button class="tab-btn" data-tab="world">World</button>
+        <button class="tab-btn" data-tab="stopwatch">Stopwatch</button>
+        <button class="tab-btn" data-tab="timer">Timer</button>
+    </nav>
+
+    <div id="digital" class="tab active">
+        <h2>Digital Clock</h2>
+        <div id="clock"></div>
+        <div id="date"></div>
+    </div>
+
+    <div id="analog" class="tab">
+        <h2>Analog Clock</h2>
+
+        <div class="analog-clock">
+            <div class="clock-face">
+                <div class="hand hour" id="hour"></div>
+                <div class="hand minute" id="minute"></div>
+                <div class="hand second" id="second"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="world" class="tab">
+        <h2>World Clock</h2>
+
+        <p>🇮🇳 India: <span id="india"></span></p>
+        <p>🇬🇧 UK: <span id="uk"></span></p>
+        <p>🇺🇸 USA: <span id="usa"></span></p>
+    </div>
+
+    <div id="stopwatch" class="tab">
+        <h2>Stopwatch</h2>
+
+        <h3 id="display">00:00:00</h3>
+
+        <button onclick="startStopwatch()">Start</button>
+        <button onclick="stopStopwatch()">Stop</button>
+        <button onclick="resetStopwatch()">Reset</button>
+    </div>
+
+    <div id="timer" class="tab">
+        <h2>Countdown Timer</h2>
+
+        <input type="number" id="minutes" placeholder="Minutes">
+
+        <button onclick="startCountdown()">
+            Start Timer
+        </button>
+
+        <h3 id="timerDisplay">00:00</h3>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
