@@ -7,7 +7,7 @@
 
 body{
     text-align:center;
-    background:#0f172a;
+    background:#414141;
     color:white;
     min-height:100vh;
     padding:30px;
@@ -71,7 +71,7 @@ nav{
 
 #clock{
     font-size:60px;
-    color:#38bdf8;
+    color:#38f858;
     margin-top:20px;
     font-weight:bold;
 }

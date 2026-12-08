@@ -11,5 +11,8 @@ This is a repo in which I collect my JS projects.
 ## ColorFull Screen
 🔗 https://javascript-projects-colorfullscreen.vercel.app/
 
+## My Clock
+🔗 https://my-clock-swart.vercel.app/
+
 ---
 🔨 Other projects are currently under development and will be added soon.
